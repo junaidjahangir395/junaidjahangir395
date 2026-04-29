@@ -1,14 +1,14 @@
 <div align="center">
 
 ```
-╔══════════════════════════════════════════════════════════╗
-║                                                          ║
-║         SELECT * FROM analyst WHERE passion = TRUE;      ║
-║                                                          ║
-╚══════════════════════════════════════════════════════════╝
+                         ╔══════════════════════════════════════════════════════════╗
+                         ║                                                          ║
+                         ║         SELECT * FROM analyst WHERE passion = TRUE;      ║
+                         ║                                                          ║
+                         ╚══════════════════════════════════════════════════════════╝
 ```
 
-# Hey, I'm [Md junaid jahangir] 👋
+# Hey, I'm Md junaid jahangir 👋
 ### Data Analyst · Turning Raw Data into Real Decisions
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
