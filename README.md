@@ -8,7 +8,7 @@
 ╚══════════════════════════════════════════════════════════╝
 ```
 
-# Hey, I'm [Your Name] 👋
+# Hey, I'm [Md junaid jahangir] 👋
 ### Data Analyst · Turning Raw Data into Real Decisions
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
